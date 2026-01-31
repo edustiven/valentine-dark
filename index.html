@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>San Valentín 🖤</title>
+<style>
+body {
+  background: #0b0b0b;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#yes {
+  background: #b00020;
+  color: white;
+}
+#no {
+  background: #333;
+  color: white;
+  position: absolute;
+}
+</style>
+</head>
+
+<body>
+<div>
+  <h1>¿Quieres ser mi San Valentín? 🖤</h1>
+  <p>Piénsalo bien…</p>
+  <br>
+  <button id="yes" onclick="aceptar()">Sí</button>
+  <button id="no">No</button>
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", () => {
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 50);
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+});
+
+function aceptar() {
+  document.body.innerHTML = `
+    <h1>Sabía que no ibas a huir de mí 😈🖤</h1>
+    <p>Feliz San Valentín.</p>
+  `;
+}
+</script>
+</body>
+</html>
